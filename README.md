@@ -5,7 +5,7 @@ captions, carousels, plans, replies, DM texts, profile audits, stats and reuse.
 
 | Skill | What it does |
 |---|---|
-| ig-setup | One-time interview. Writes `instagram-brand.md`, which the others read |
+| ig-setup | One-time interview. Writes `~/.claude/instagram-brand.md`, which the others read |
 | ig-hook | 10 opening lines, each a different type |
 | ig-reel | A timed script: what to say, what is on screen, what to film |
 | ig-caption | Caption and 5-8 hashtags. Optional YouTube Shorts version |
