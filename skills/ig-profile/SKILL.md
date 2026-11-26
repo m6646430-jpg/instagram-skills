@@ -6,14 +6,14 @@ description: Audit and rewrite an Instagram profile: name, bio, link, highlights
 
 Before writing, look for `instagram-brand.md` in the working directory. If it exists, follow it for audience, voice, topics, banned words and call-to-action keywords. If it does not exist, ask the user for their audience and topic in one question, then continue. Suggest running `ig-setup` once.
 
-Ask the user to paste their name field, bio, link and what their three pinned posts are. A screenshot works too.
+Ask the user to paste their name field, bio, link, highlight names and what their three pinned posts are. A screenshot works too.
 
 Check each and mark it OK or FIX:
 - **Name field** (searchable, 64 characters): does it contain what people search for, not just a name?
 - **Bio line 1:** who you are, for whom.
 - **Bio lines 2-3:** what they get by following. Concrete topics.
 - **Bio last line:** one action. A DM keyword or a link.
-- **Link:** does it match the last line?
+- **Link:** does it match the last line? If the action is a DM keyword, the link should not compete with it: mark FIX, or say why both stay.
 - **Pinned posts:** one intro, one best performer, one that shows the offer.
 - **Highlights:** named for what a visitor wants (Start here, Results, Free), not dates.
 

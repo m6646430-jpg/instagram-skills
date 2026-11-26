@@ -20,9 +20,9 @@ Shape:
 
 Rules:
 - If the material is too long, keep the most useful 20% and offer the full version on reply.
-- No keys, passwords, private file paths or personal data.
+- No actual key values, passwords, private file paths or personal data. Naming a requirement such as "an API key" is fine.
 - Money topics: include "This is my own system, not financial advice."
 
 Never invent facts, numbers, results or personal stories. If the user has not given a number, write `[your number]` and say so at the end. For money, health or legal topics, write it as the creator's own experience, not advice.
 
-Save as `KEYWORD.txt` if the user runs a keyword bot that reads reply files.
+If the user runs a keyword bot that reads reply files, offer to save the text as `KEYWORD.txt` in the replies folder named in the brand profile. If that file already exists, show what would change and ask before overwriting.

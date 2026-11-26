@@ -9,9 +9,9 @@ Before writing, look for `instagram-brand.md` in the working directory. If it ex
 Write 10 hooks for the topic. A hook is what is said and shown in the first 2 seconds.
 
 Rules:
-- 12 words or fewer. Spoken in under 3 seconds.
+- 8 words or fewer, so it can be said in 3 seconds. A placeholder such as `[your number]` counts as one word.
 - One idea. No greeting, no "in this video".
-- Each must be a different type. Use these types and label them:
+- Each must be a different type. Use these types and label them. If the user gave no numbers or results, do not fill types 1, 4 and 10 with placeholders; replace them with a second Contrarian, Question and Callout.
   1. Number ("60 interviews. 1 offer.")
   2. Contrarian ("Easy Apply is not working.")
   3. Mistake ("The resume line that gets you rejected.")

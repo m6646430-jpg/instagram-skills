@@ -10,7 +10,7 @@ Output 6 to 9 slides. For each: **Headline** (7 words or fewer) and **Body** (25
 
 - Slide 1: the hook. Promise a specific outcome. No logo slide, no "intro".
 - Slide 2: why this matters, or the mistake most people make.
-- Middle slides: one point per slide. Number them (2/7) so people know how far they are.
+- Middle slides: one point per slide. Prefix each with its point number (1/5) so people know how far they are. The prefix does not count toward the 7 words.
 - Second-to-last slide: the summary as a checklist. This is the slide people save.
 - Last slide: one call to action.
 

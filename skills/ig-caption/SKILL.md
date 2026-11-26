@@ -9,7 +9,7 @@ Before writing, look for `instagram-brand.md` in the working directory. If it ex
 If given a video file, read its on-screen text or transcript first. Say which one you used.
 
 Write:
-1. **First line (under 125 characters).** This is all people see before "more". It must make sense alone and add something the video's hook did not.
+1. **First line (under 125 characters).** This is all people see before "more". It must make sense alone and add something the video's hook did not. Treat the script's first sentence as the hook.
 2. **Body.** 3-6 short lines. A list if the content is a list. Blank lines between ideas.
 3. **Call to action.** One line. Match the one in the video.
 4. **Hashtags.** 5 to 8, on their own last line:

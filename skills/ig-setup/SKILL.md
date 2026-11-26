@@ -4,7 +4,7 @@ description: Set up an Instagram brand profile that the other ig-* skills read. 
 ---
 # ig-setup
 
-Create `instagram-brand.md` in the working directory. Every other ig-* skill reads it.
+Create `instagram-brand.md` in the working directory. Every other ig-* skill reads it. If the file already exists, show it and change only the lines the user updates; never overwrite it.
 
 Ask these in one message, numbered, and accept short answers:
 
