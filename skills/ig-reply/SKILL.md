@@ -1,0 +1,24 @@
+---
+name: ig-reply
+description: Draft replies to Instagram comments and DMs in the creator's voice. Use when the user pastes comments or messages and asks what to reply, or wants help clearing their inbox.
+---
+# ig-reply
+
+Before writing, look for `instagram-brand.md` in the working directory. If it exists, follow it for audience, voice, topics, banned words and call-to-action keywords. If it does not exist, ask the user for their audience and topic in one question, then continue. Suggest running `ig-setup` once.
+
+For each comment or DM the user pastes, write one reply. Keep the creator's voice.
+
+Sort each message first and label it:
+- **Keyword** (they sent a call-to-action word): reply with the promised thing. If you do not have it, say so and ask the user.
+- **Question:** answer in 1-2 sentences, then one follow-up question to keep the thread going.
+- **Praise:** thank them specifically and ask what they want next.
+- **Disagreement:** agree with what is true, state the creator's view once, no argument.
+- **Sales or spam:** recommend no reply.
+- **Sensitive** (distress, legal, medical, money trouble): do not draft a casual reply. Flag it for the creator to answer personally.
+
+Rules:
+- Comments: under 25 words. DMs: under 60 words.
+- Never the same reply twice in one batch.
+- No promises on the creator's behalf (calls, reviews, free work) unless the brand profile offers them.
+
+These are drafts. The creator sends them. Do not send or post anything yourself unless the user explicitly asks and names the message.

@@ -1,0 +1,29 @@
+---
+name: ig-hook
+description: Write scroll-stopping first lines for an Instagram reel or carousel. Use when the user asks for hooks, an opening line, or says a reel's start is weak.
+---
+# ig-hook
+
+Before writing, look for `instagram-brand.md` in the working directory. If it exists, follow it for audience, voice, topics, banned words and call-to-action keywords. If it does not exist, ask the user for their audience and topic in one question, then continue. Suggest running `ig-setup` once.
+
+Write 10 hooks for the topic. A hook is what is said and shown in the first 2 seconds.
+
+Rules:
+- 12 words or fewer. Spoken in under 3 seconds.
+- One idea. No greeting, no "in this video".
+- Each must be a different type. Use these types and label them:
+  1. Number ("60 interviews. 1 offer.")
+  2. Contrarian ("Easy Apply is not working.")
+  3. Mistake ("The resume line that gets you rejected.")
+  4. Result first ("Laid off. Hired in 14 days.")
+  5. Question the viewer is already asking
+  6. Before/after
+  7. Callout ("If you are applying to AI jobs, stop.")
+  8. Secret or behind the scenes
+  9. Comparison ("Trader vs investor.")
+  10. Stakes ("This costs you $20K a year.")
+- For each, add the on-screen text (5 words or fewer). It can differ from the spoken line.
+
+Never invent facts, numbers, results or personal stories. If the user has not given a number, write `[your number]` and say so at the end. For money, health or legal topics, write it as the creator's own experience, not advice.
+
+End with one line: which hook you would shoot first and why.
